@@ -1,7 +1,7 @@
 {
     "schema": "baldio-app/1.0",
     "source": "https://baldio.eu/api/v1/projectos",
-    "updated": "2026-11-27T08:30:44+00:00",
+    "updated": "2026-11-29T20:30:14+00:00",
     "count": 258,
     "tipos": {
         "alimentacao-economia-local": "Alimentação / Economia local",
@@ -385,9 +385,16 @@
             "stage": null,
             "description": "Inserida num dos maiores carvalhais da Peninsula Ibérica,  tem um moínho e dois açudes, e o ribeiro de Petimão serpenteia pelos seus campos. Local com privacidade, isolado do correrio do mundo moderno",
             "body": "",
-            "logo": "",
+            "logo": "https://baldio.eu/uploads/2026/11/29_093541_2e48fb16.jpg",
             "banner": "https://baldio.eu/uploads/2026/10/12_203547_e72aee60.jpg",
-            "gallery": [],
+            "gallery": [
+                "https://baldio.eu/uploads/2026/11/29_093607_52566757.jpg",
+                "https://baldio.eu/uploads/2026/11/29_093620_5c2f762f.jpg",
+                "https://baldio.eu/uploads/2026/11/29_093631_cfe378de.jpg",
+                "https://baldio.eu/uploads/2026/11/29_093646_bcce7a2e.jpg",
+                "https://baldio.eu/uploads/2026/11/29_093710_44e33e3b.jpg",
+                "https://baldio.eu/uploads/2026/11/29_093731_24e261fa.jpg"
+            ],
             "tags": [],
             "tag_slugs": [],
             "location_label": "Fafe",
@@ -411,9 +418,9 @@
             "verified": true,
             "url": "https://baldio.eu/projectos/casa-do-moinho-da-insua",
             "created_at": "2026-10-12 21:47:13",
-            "updated_at": "2026-10-28 01:48:35",
+            "updated_at": "2026-11-29 09:35:42",
             "thumb": "img/2026-10-12_203547_e72aee60-480.jpg",
-            "logo_thumb": null
+            "logo_thumb": "img/2026-11-29_093541_2e48fb16-480.jpg"
         },
         {
             "id": 283,
