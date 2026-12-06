@@ -1,7 +1,7 @@
 {
     "schema": "baldio-app/1.0",
     "source": "https://baldio.eu/api/v1/projectos",
-    "updated": "2026-12-05T20:28:38+00:00",
+    "updated": "2026-12-06T07:30:05+00:00",
     "count": 260,
     "tipos": {
         "alimentacao-economia-local": "Alimentação / Economia local",
@@ -29,7 +29,17 @@
             "body": "<p>Somos um projeto comunitário e voluntário de permacultura e agricultura urbana, criado em 2009, situado na Faculdade de Ciências da Universidade de Lisboa (FCUL).</p><p>Funcionamos como um espaço de aprendizagem e experimentação, enquanto jardim alimentício permanente e laboratório ao ar livre, aberto ao público em geral.</p><p><br></p><p>Focamo-nos em práticas ecológicas, com base na permacultura, promovendo a regeneração do solo, compostagem e vermicompostagem de resíduos orgânicos, policulturas e promoção da biodiversidade.</p><p><br></p><p>Adotamos um modelo sociocrático não hierárquico com decisões coletivas, composto por Guardiões (por áreas como sementes, estufa, compostagem e outras tantas).</p><p><br></p><p>Reunimos todas as quintas-feiras à tarde, para pôr as mãos na terra e conviver! :)</p>",
             "logo": "",
             "banner": "https://baldio.eu/uploads/2026/12/05_200616_031527f8.jpg",
-            "gallery": [],
+            "gallery": [
+                "https://baldio.eu/uploads/2026/12/05_203305_f91746d4.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203308_1773614b.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203311_c4094c3c.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203314_6e1a1db3.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203317_490e631d.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203320_d67389ff.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203323_80477375.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203326_62a4f2de.jpg",
+                "https://baldio.eu/uploads/2026/12/05_203329_82a39dd6.jpg"
+            ],
             "tags": [],
             "tag_slugs": [],
             "location_label": "Lisboa",
