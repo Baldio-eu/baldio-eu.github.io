@@ -1,7 +1,7 @@
 {
     "schema": "baldio-app/1.0",
     "source": "https://baldio.eu/api/v1/projectos",
-    "updated": "2026-12-06T07:30:05+00:00",
+    "updated": "2026-12-06T20:30:04+00:00",
     "count": 260,
     "tipos": {
         "alimentacao-economia-local": "Alimentação / Economia local",
@@ -8348,7 +8348,7 @@
             "description": "Terreno em recuperação em Álvaro/Oleiros com intenção de laboratório cultural e agrícola.",
             "body": "",
             "logo": "",
-            "banner": "",
+            "banner": "https://baldio.eu/uploads/2026/12/06_091735_25851ff6.jpg",
             "gallery": [],
             "tags": [
                 "Oleiros",
@@ -8368,9 +8368,9 @@
             "distrito": "Castelo Branco",
             "zona": "centro",
             "pais": "PT",
-            "location_lat": 39.9196,
-            "location_lng": -7.912,
-            "morada": "",
+            "location_lat": 39.9662645,
+            "location_lng": -7.9602715,
+            "morada": "6160-010",
             "website": "https://www.instagram.com/acrarpt",
             "owner_name": "Luís Rodrigues & Julian",
             "email": "",
@@ -8385,8 +8385,8 @@
             "verified": true,
             "url": "https://baldio.eu/projectos/acrarpt",
             "created_at": "2026-06-19 10:59:45",
-            "updated_at": "2026-07-19 19:57:38",
-            "thumb": null,
+            "updated_at": "2026-12-06 09:17:46",
+            "thumb": "img/2026-12-06_091735_25851ff6-480.jpg",
             "logo_thumb": null
         },
         {
