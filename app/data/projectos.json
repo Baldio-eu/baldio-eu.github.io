@@ -1,7 +1,7 @@
 {
     "schema": "baldio-app/1.0",
     "source": "https://baldio.eu/api/v1/projectos",
-    "updated": "2026-12-16T21:03:20+00:00",
+    "updated": "2026-12-23T22:55:17+00:00",
     "count": 267,
     "tipos": {
         "alimentacao-economia-local": "Alimentação / Economia local",
@@ -6134,8 +6134,8 @@
             "type": "quinta-agroecologia",
             "type_name": "Quinta / Agroecologia",
             "stage": null,
-            "description": "Agrofloresta || food forest",
-            "body": "",
+            "description": "Food Forest in Central Portugal\nNative plants & habitats\nPermaculture and syntropic agriculture principles",
+            "body": "<p>Agrofloresta da Lameira is a food forest project created in 2024, using syntropic agriculture and permaculture techniques</p><p>adapted to the site. On about half an acre, there are over 1,000 trees and plants with a huge diversity of species, focusing on</p><p>diversified food production, ecological preservation of native species, and the creation of new natural habitats. On land formerly</p><p>used for family farming and later abandoned, this project aims to prove to new generations that it is possible, even today, to</p><p>produce abundance using a regenerative, protective, and resilient form of agriculture during periods of major environmental</p><p>problems.</p>",
             "logo": "",
             "banner": "",
             "gallery": [],
@@ -6162,7 +6162,7 @@
             "verified": true,
             "url": "https://baldio.eu/projectos/agrofloresta-da-lameira",
             "created_at": "2026-07-07 15:22:16",
-            "updated_at": "2026-07-07 15:22:45",
+            "updated_at": "2026-12-23 13:55:56",
             "thumb": null,
             "logo_thumb": null
         },
