@@ -1,7 +1,7 @@
 {
     "schema": "baldio-app/1.0",
     "source": "https://baldio.eu/api/v1/projectos",
-    "updated": "2026-12-23T22:55:17+00:00",
+    "updated": "2026-12-28T22:27:04+00:00",
     "count": 267,
     "tipos": {
         "alimentacao-economia-local": "Alimentação / Economia local",
@@ -6138,7 +6138,15 @@
             "body": "<p>Agrofloresta da Lameira is a food forest project created in 2024, using syntropic agriculture and permaculture techniques</p><p>adapted to the site. On about half an acre, there are over 1,000 trees and plants with a huge diversity of species, focusing on</p><p>diversified food production, ecological preservation of native species, and the creation of new natural habitats. On land formerly</p><p>used for family farming and later abandoned, this project aims to prove to new generations that it is possible, even today, to</p><p>produce abundance using a regenerative, protective, and resilient form of agriculture during periods of major environmental</p><p>problems.</p>",
             "logo": "",
             "banner": "",
-            "gallery": [],
+            "gallery": [
+                "https://baldio.eu/uploads/2026/12/28_103512_028223af.jpg",
+                "https://baldio.eu/uploads/2026/12/28_103614_ebafc03b.jpg",
+                "https://baldio.eu/uploads/2026/12/28_103736_4e31def6.jpg",
+                "https://baldio.eu/uploads/2026/12/28_104036_d83ff343.jpg",
+                "https://baldio.eu/uploads/2026/12/28_104141_99082c5c.jpg",
+                "https://baldio.eu/uploads/2026/12/28_104502_e398702f.jpg",
+                "https://baldio.eu/uploads/2026/12/28_104706_813d3d17.jpg"
+            ],
             "tags": [],
             "tag_slugs": [],
             "location_label": "Viseu",
@@ -6148,7 +6156,7 @@
             "location_lat": 40.6568772,
             "location_lng": -7.8634858,
             "morada": "",
-            "website": "https://agrofloretalameira.wixsite.com/agro",
+            "website": "",
             "owner_name": "Rafael",
             "email": "paulorafaelcabral@gmail.com",
             "phone": "",
@@ -6162,7 +6170,7 @@
             "verified": true,
             "url": "https://baldio.eu/projectos/agrofloresta-da-lameira",
             "created_at": "2026-07-07 15:22:16",
-            "updated_at": "2026-12-23 13:55:56",
+            "updated_at": "2026-12-28 10:32:56",
             "thumb": null,
             "logo_thumb": null
         },
